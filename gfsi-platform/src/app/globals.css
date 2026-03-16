@@ -1,0 +1,92 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=DM+Mono:wght@400;500&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --font-body: 'DM Sans', system-ui, sans-serif;
+  --font-display: 'DM Sans', system-ui, sans-serif;
+  --font-mono: 'DM Mono', monospace;
+
+  --color-gfsi: #00843D;
+  --color-gfsi-light: #e6f4ed;
+  --color-ssci: #0072CE;
+  --color-ssci-light: #e6f1fa;
+  --color-both: #7c3aed;
+  --color-both-light: #ede9fe;
+
+  --sidebar-width: 256px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  background: #f8f9fc;
+  color: #1a1f36;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #d1d5db;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #9ca3af;
+}
+
+/* Phase badge colors */
+.phase-badge {
+  @apply inline-flex items-center justify-center w-7 h-7 rounded-full text-xs font-semibold;
+}
+.phase-A { background: #dbeafe; color: #1d4ed8; }
+.phase-B { background: #fef3c7; color: #d97706; }
+.phase-C { background: #fce7f3; color: #be185d; }
+.phase-D { background: #fee2e2; color: #dc2626; }
+.phase-E { background: #d1fae5; color: #059669; }
+.phase-F { background: #ede9fe; color: #7c3aed; }
+.phase-G { background: #e0f2fe; color: #0284c7; }
+.phase-MCA { background: #f1f5f9; color: #475569; }
+
+/* Initiative badges */
+.badge-gfsi {
+  background: var(--color-gfsi-light);
+  color: var(--color-gfsi);
+  @apply text-xs font-semibold px-2 py-0.5 rounded-full;
+}
+.badge-ssci {
+  background: var(--color-ssci-light);
+  color: var(--color-ssci);
+  @apply text-xs font-semibold px-2 py-0.5 rounded-full;
+}
+.badge-both {
+  background: var(--color-both-light);
+  color: var(--color-both);
+  @apply text-xs font-semibold px-2 py-0.5 rounded-full;
+}
+
+/* Card styles */
+.card {
+  @apply bg-white rounded-xl border border-gray-100 shadow-sm;
+}
+
+/* Status colors */
+.status-open { color: #dc2626; }
+.status-active { color: #059669; }
+.status-completed { color: #6b7280; }
+.status-on_hold { color: #d97706; }
